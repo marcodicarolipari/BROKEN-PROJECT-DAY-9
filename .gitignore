@@ -1,0 +1,85 @@
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vscode/.history
+
+# IDE - Other
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Angular
+dist/
+.angular/
+*.code-workspace
+
+# Node
+node_modules/
+npm-debug.log*
+npm-error.log*
+pnpm-debug.log*
+pnpm-error.log*
+yarn-error.log*
+yarn-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Testing
+coverage/
+karma.conf.js
+.nyc_output/
+
+# Build files
+*.js.map
+*.js.bak
+!webpack.config.js
+!webpack-remote.config.js
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# System files
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# TypeScript
+*.tsbuildinfo
+
+# Compilation output
+out/
+build/
+
+# Webpack cache
+.cache/
+webpack_cache/
+
+# Angular CLI cache
+.angular/cache/
+
+# Production build
+dist/
